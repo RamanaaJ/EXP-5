@@ -116,8 +116,8 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 | 4 |3000 |6.22 |
 | 5 |2000 |6.22 |
 | 6 |1000 |6.19 |
-| 7 |750 |6.15 |
-| 8 |500 |5.00 |
+| 7 |850 |6.18 |
+| 8 |700 |6.11 |
 
 ## FORMULAE
 
