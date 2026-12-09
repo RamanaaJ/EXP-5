@@ -2,7 +2,7 @@
 
 | **Name:** |Ramanaa J | **Reg. No.:** |212226100036|
 |---|---|---|---|
-| **Date:** |18/11/26 | **Batch / Section:** |26ODJ150 |
+| **Date:** |21/10/26 | **Batch / Section:** |26ODJ150 |
 
 ---
 
